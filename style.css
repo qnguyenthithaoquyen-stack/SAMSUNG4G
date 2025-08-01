@@ -1,0 +1,48 @@
+/* Áp dụng cho toàn bộ trang web */
+body {
+    font-family: Arial, sans-serif; /* Chọn font chữ dễ đọc */
+    background-color: #f4f4f9; /* Màu nền xám nhạt */
+    color: #333; /* Màu chữ đen */
+    margin: 0;
+    padding: 20px;
+}
+
+/* Định dạng cho phần tiêu đề */
+header {
+    background-color: #0056b3; /* Màu nền xanh dương */
+    color: white; /* Chữ màu trắng */
+    padding: 10px 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+/* Định dạng cho khung chính */
+main {
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Tạo hiệu ứng đổ bóng */
+}
+
+/* Định dạng cho nút bấm */
+button {
+    background-color: #28a745; /* Màu nền xanh lá */
+    color: white;
+    padding: 10px 15px;
+    border: none; /* Bỏ viền */
+    border-radius: 5px;
+    cursor: pointer; /* Biến con trỏ thành hình bàn tay khi di vào */
+    margin-top: 10px;
+}
+
+/* Thay đổi màu khi di chuột vào nút */
+button:hover {
+    background-color: #218838;
+}
+
+/* Định dạng cho khu vực chứa ảnh */
+.image-container img {
+    max-width: 100%; /* Đảm bảo ảnh không bị tràn ra ngoài */
+    border-radius: 5px;
+}
